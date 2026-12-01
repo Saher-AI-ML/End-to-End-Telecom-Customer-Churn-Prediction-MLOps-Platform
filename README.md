@@ -134,19 +134,6 @@ python src/train.py              # add --n-iter 5 for a quick run
 
 After retraining, rebuild the Docker image (`docker compose up --build`) so it contains the new model.
 
-## Results
-
-<!-- Run `python src/print_metrics.py` and paste the tables it prints here. -->
-
-Final scores on the held-out test set, and the cross-validation comparison of the candidate models:
-
-| Metric  | Test set  |
-| ------- | --------- |
-| ROC-AUC | _fill in_ |
-| PR-AUC  | _fill in_ |
-| Recall  | _fill in_ |
-| F1      | _fill in_ |
-
 ## Testing and CI
 
 ```bash
